@@ -1,0 +1,17 @@
+{
+    "python.pythonPath": "python",
+    "python.analysis.diagnosticMode": "workspace",
+    "python.analysis.autoSearchPaths": true,
+    "python.analysis.typeCheckingMode": "basic",
+    "python.analysis.extraPaths": [
+        "${workspaceFolder}",
+        "${workspaceFolder}/agent",
+        "${workspaceFolder}/ai",
+        "${workspaceFolder}/common"
+    ],
+    "python.envFile": "${workspaceFolder}/.env",
+    "python.analysis.inlayHints.enabled": true,
+    "python.analysis.include": [
+        "**/*.py"
+    ]
+}
